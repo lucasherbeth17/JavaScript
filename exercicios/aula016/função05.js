@@ -1,0 +1,10 @@
+// Recursividade - Função que chama a si mesma
+function fatorial(n) {
+    if (n == 1) {
+        return 1
+    } else {
+        return n * fatorial(n-1)
+    }
+}
+
+console.log(fatorial(10)) // 120

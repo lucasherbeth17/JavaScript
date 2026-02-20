@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>País</title>
+</head>
+<body>
+    <h1>Verificador de Nacionalidade</h1>
+    Digite o país onde você vive: <input type="text" name="txtpaís" id="txtpaís">
+    <input type="button" value="Verificar" onclick="verificar()">
+    <div id="nação"></div>
+    <script>
+        function verificar(){
+            var txtpaís = window.document.querySelector('input#txtpaís')
+            var país = String(txtpaís.value) 
+            nação.innerHTML = `<p>Você vive em <strong>${país}</strong></p>`
+            if (país == 'Brasil' || país == 'brasil') {
+                nação.innerHTML += `<p>Você é <strong>Brasileiro</strong></p>`
+            } else {
+                nação.innerHTML += `<p>Você é <strong>Estrangeiro</strong></p>`
+            }
+        }
+    </script>
+</body>
+</html>
